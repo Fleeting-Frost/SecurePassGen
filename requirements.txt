@@ -1,0 +1,6 @@
+customtkinter>=5.2
+pystray>=0.19
+Pillow>=10.0
+cryptography>=41.0
+bcrypt>=4.0
+pyinstaller>=6.0
