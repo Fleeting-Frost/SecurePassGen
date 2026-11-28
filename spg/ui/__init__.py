@@ -1,0 +1,2 @@
+"""Frontend: CustomTkinter user interface."""
+
